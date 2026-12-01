@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1048446056972",
+    "project_id": "fauziah-e8ce5",
+    "storage_bucket": "fauziah-e8ce5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048446056972:android:342450312c4303f5b24c29",
+        "android_client_info": {
+          "package_name": "com.fixcampus.fixcampus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1048446056972-apdv5oc924c4abcpm56bcubf6huc47ob.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt5Ol_wX2tZgpMOAMIt1z6dj2mFrPNQaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1048446056972-apdv5oc924c4abcpm56bcubf6huc47ob.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
